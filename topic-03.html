@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>三、热学 · 大学物理 A 复习</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">大学物理 A · 期末复习</a>
+  <div class="topnav"><a href="index.html">首页目录</a><a href="index.html#cheatsheet">剔除说明</a></div>
+</header>
+<div class="tabs">
+  <a class="tab" href="topic-01.html">力学</a>
+  <a class="tab" href="topic-02.html">振动波动</a>
+  <a class="tab active" href="topic-03.html">热学</a>
+  <a class="tab" href="topic-04.html">电磁学</a>
+  <a class="tab" href="topic-05.html">波动光学</a>
+  <a class="tab" href="topic-06.html">量子物理</a>
+  <a class="tab" href="subjective.html">★重点主观题</a>
+</div>
+<main class="wrap">
+  <section class="chapter-head"><span class="chapnum">03</span><h1>三、热学</h1></section>
+  <p class="chapter-desc">气体动理论、热力学第一定律、循环与效率。已剔除超纲题：5。</p>
+
+  <section class="block"><h2>考点讲解</h2>
+    <p><strong class="term">理想气体状态方程：</strong><span class="formula">pV = νRT = nkT</span>，分子数密度 <span class="formula">n = p/(kT)</span>。</p>
+    <p><strong class="term">热力学第一定律：</strong><span class="formula">Q = ΔE + W</span>（系统吸热 Q 为正，对外做功 W 为正）。</p>
+    <p><strong class="term">等值过程：</strong>等体 W=0；等压 W=pΔV；等温 ΔE=0；绝热 Q=0。</p>
+    <p><strong class="term">自由度与内能：</strong>单原子 i=3，刚性双原子 i=5；<span class="formula">E = (i/2)νRT</span>。</p>
+    <p><strong class="term">卡诺循环：</strong>效率 <span class="formula">η = 1 − T₂/T₁</span>，只与高低温热源温度有关。</p>
+    <p><strong class="term">麦克斯韦速率分布：</strong>f(v) 表示速率在 v 附近单位速率区间内的分子数占比。</p>
+  </section>
+
+  <section class="block"><h2>做题技巧</h2>
+    <ol class="tips">
+      <li>判断过程类型：内能 E∝T，E-p 图过原点的直线意味着 T∝p，由 pV=νRT 得 V 恒定 → 等体过程。</li>
+      <li>「吸热、内能增量、对外做功三者均负」：等压压缩（体积减小对外做功为负，温度降低内能减小，放热）。</li>
+      <li>热机效率 η=W/Q 吸 是普适定义；η=1−T₂/T₁ 只对可逆卡诺热机成立。</li>
+      <li>第一类永动机违背热力学第一定律（能量守恒）。</li>
+      <li>分子数 N = pV/(kT)，注意与摩尔数 ν=pV/(RT) 区分。</li>
+    </ol>
+  </section>
+
+  <section class="block"><h2>一、单选题（已剔除 5）</h2>
+  <div class="qlist">
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·1</span><span class="qno">第 1 题</span></div>
+      <div class="qstem">若室内生起炉子后温度从 T₁=288 K 升高到 T₂=300 K，而室内空气（视为理想气体）气压 p 不变，则此时室内的分子数减少了（　）</div>
+      <ul class="opts"><li>A、1%</li><li>B、20%</li><li>C、10%</li><li>D、4%</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：D。pV=nkT 中 n∝1/T，分子数减少 1−288/300=4%。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·2</span><span class="qno">第 2 题</span></div>
+      <div class="qstem">关于温度的意义，下列几种说法错误的是（　）</div>
+      <ul class="opts"><li>A、气体的温度是分子平均动能的量度</li><li>B、温度只能用来描述大量分子的集体状态，对单个分子谈论其温度毫无意义</li><li>C、温度反映了物质内部分子无规则运动的剧烈程度</li><li>D、从微观上看，气体的温度表示每个气体分子的冷热程度</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：D。温度是大量分子集体状态的宏观量，不能表示单个分子的冷热。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·3</span><span class="qno">第 3 题</span></div>
+      <div class="qstem">一理想气体系统，经历了某一个过程后，系统所吸收的热量、对外做的功和内能的增量均为负值，则该过程可能是（　）</div>
+      <ul class="opts"><li>A、等压压缩</li><li>B、等温膨胀</li><li>C、绝热压缩</li><li>D、等体降温</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：A。等压压缩：体积减小对外做功为负，温度降低内能减小，放热。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·4</span><span class="qno">第 4 题</span></div>
+      <div class="qstem">一定质量的氮气到达平衡，其热力学温度为 T，在该温度下氮气分子可看作是刚性的，则在这种情况下，氮气分子绕质心的转动对能量自由度 i 的贡献为（　）</div>
+      <ul class="opts"><li>A、3</li><li>B、4</li><li>C、5</li><li>D、6</li><li>E、2</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：E。刚性双原子分子绕质心转动有 2 个自由度。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·6</span><span class="qno">第 5 题</span></div>
+      <div class="qstem">对于理想气体系统来说，在下列过程中，哪个过程系统所吸收的热量、内能的增量和对外做的功三者均为负值（　）</div>
+      <ul class="opts"><li>A、等体降压过程</li><li>B、等温膨胀过程</li><li>C、等压压缩过程</li><li>D、绝热膨胀过程</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：C。等压压缩：对外做功负、内能减小、放热，三者均负。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·7</span><span class="qno">第 6 题</span></div>
+      <div class="qstem">一定量某理想气体所经历的循环过程是：从初态 (V₀, T₀) 开始，先经绝热膨胀使其体积增大 1 倍，再经等体升温回复到初态温度 T₀，最后经等温过程使其体积回复为 V₀，则气体在此循环过程中（　）</div>
+      <ul class="opts"><li>A、对外所做的净功大于零</li><li>B、对外所做的净功小于零</li><li>C、从外界净吸的热量大于零</li><li>D、系统内能增加</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：B。该循环为逆循环（制冷机），对外净功小于零。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·8</span><span class="qno">第 7 题</span></div>
+      <div class="qstem">一容器内装有氮气和氧气，则氮分子和氧分子的方均根速率之比为（　）</div>
+      <ul class="opts"><li>A、1/2</li><li>B、1/4</li><li>C、√7/√8</li><li>D、√8/√7</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：D。v_rms∝√(1/M)，M_N₂=28，M_O₂=32，v_N₂/v_O₂=√(32/28)=√8/√7。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·9</span><span class="qno">第 8 题</span></div>
+      <div class="qstem">如果将卡诺循环所包围的面积从 ABCDA 缩小为 AB'C'DA，那么前后两个循环所做的净功和热机效率关系是（　）</div>
+      <ul class="opts"><li>A、净功减少，效率降低</li><li>B、净功减少，效率不变</li><li>C、净功不变，效率不变</li><li>D、净功减少，效率增加</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：B。净功等于循环面积，面积减小净功减少；卡诺效率只取决于高低温热源温度，不变。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·10</span><span class="qno">第 9 题</span></div>
+      <div class="qstem">若在某一过程中，一定量的理想气体内能 E 随压强 p 的变化关系为一直线（其延长线过 E−p 图的原点），则该过程为（　）</div>
+      <ul class="opts"><li>A、等温过程</li><li>B、等压过程</li><li>C、等体过程</li><li>D、绝热过程</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：C。E∝T，E−p 过原点直线即 T∝p，由 pV=νRT 得 V 恒定 → 等体。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·11</span><span class="qno">第 10 题</span></div>
+      <div class="qstem">关于热机循环及其效率，下列说法中正确的是（　）</div>
+      <ul class="opts"><li>A、任何热机的效率均可表示为 η = W/Q 吸</li><li>B、任何可逆热机的效率均可表示为 η = 1 − T 低/T 高</li><li>C、一条等温线与一条绝热线可以相交两次</li><li>D、两条绝热线与一条等温线可以构成一个循环</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：A。η=W/Q 吸 是热机效率的普适定义。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·12</span><span class="qno">第 11 题</span></div>
+      <div class="qstem">对于单原子分子理想气体，在等压膨胀过程下，系统对外做功与吸收热量之比 W/Q =（　）</div>
+      <ul class="opts"><li>A、1/3</li><li>B、1/4</li><li>C、2/5</li><li>D、2/7</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：C。单原子 C_p=(5/2)R，等压 Q=C_pΔT=(5/2)νRΔT，W=pΔV=νRΔT，W/Q=2/5。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·13</span><span class="qno">第 12 题</span></div>
+      <div class="qstem">一个容器内贮有 1 mol 氧气和 1 mol 氦气，若两种气体各自对器壁产生的压强分别为 p₁ 和 p₂，则两者的大小关系是（　）</div>
+      <ul class="opts"><li>A、p₁ &gt; p₂</li><li>B、p₁ &lt; p₂</li><li>C、p₁ = p₂</li><li>D、不确定</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：C。同体积同温度下，摩尔数相同的理想气体分压相同。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·14</span><span class="qno">第 13 题</span></div>
+      <div class="qstem">在 0℃ 和标准大气压 (p=1.01325×10⁵ Pa) 下，任何理想气体在 1 m³ 中含有的分子数约等于（　）</div>
+      <ul class="opts"><li>A、6.02×10²³ 个</li><li>B、2.69×10²⁵ 个</li><li>C、1.38×10²⁵ 个</li><li>D、8.31×10²⁵ 个</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：B。n=p/(kT)=1.01325×10⁵/(1.38×10⁻²³×273)≈2.69×10²⁵ 个/m³。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·15</span><span class="qno">第 14 题</span></div>
+      <div class="qstem">若在某个过程中，一定量的理想气体的内能 E 随压强 p 的变化关系为一直线（其延长线过 E−p 图的原点），则该过程为（　）</div>
+      <ul class="opts"><li>A、等温过程</li><li>B、等压过程</li><li>C、等体过程</li><li>D、绝热过程</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：C。同第 9 题，等体过程。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·16</span><span class="qno">第 15 题</span></div>
+      <div class="qstem">热力学第一定律表明（　）</div>
+      <ul class="opts"><li>A、系统对外所做的功小于吸收的热量</li><li>B、系统内能的增量小于吸收的热量</li><li>C、热机的效率小于 1</li><li>D、第一类永动机是不可能实现的</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：D。热力学第一定律即能量守恒，故第一类永动机不可能实现。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·17</span><span class="qno">第 16 题</span></div>
+      <div class="qstem">在一定速率 v 附近麦克斯韦速率分布函数 f(v) 的物理意义是：给定气体、给定温度下处于平衡态时的（　）</div>
+      <ul class="opts"><li>A、速率为 v 的分子数</li><li>B、分子数随速率 v 的变化</li><li>C、速率为 v 的分子数占总分子数的百分比</li><li>D、速率在 v 附近单位速率区间内的分子数占总分子数的百分比</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：D。f(v) 表示速率在 v 附近单位速率区间内分子数占总分子数的百分比。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·18</span><span class="qno">第 17 题</span></div>
+      <div class="qstem">若理想气体的压强为 p，温度为 T，体积为 V，一个分子的质量为 m，k 为玻尔兹曼常量，R 为普适气体常量，则该理想气体的分子数为（　）</div>
+      <ul class="opts"><li>A、pV/m</li><li>B、pV/(kT)</li><li>C、pV/(mT)</li><li>D、pV/(RT)</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：B。N = pV/(kT)。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·19</span><span class="qno">第 18 题</span></div>
+      <div class="qstem">一个容器内有两种理想气体：氧气和氮气，其摩尔数分别为 ν₁=5 mol 和 ν₂=2 mol，若两种气体各自对器壁产生的压强分别记为 p₁ 和 p₂，则两者的大小关系是（　）</div>
+      <ul class="opts"><li>A、p₁ = p₂</li><li>B、p₁ = (2/5)p₂</li><li>C、p₁ = (5/2)p₂</li><li>D、p₁ = 2p₂</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：C。同温同体积，p∝ν，故 p₁/p₂=5/2。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·20</span><span class="qno">第 19 题</span></div>
+      <div class="qstem">一定质量的氢气到达平衡，其热力学温度为 T，在该温度下氢气分子可看作是刚性的，则在这种情况下，氢气分子的质心平动对能量自由度 i 的贡献为（　）</div>
+      <ul class="opts"><li>A、3</li><li>B、4</li><li>C、5</li><li>D、6</li><li>E、2</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：A。质心平动自由度恒为 3。</div></details>
+    </div>
+  </div>
+  </section>
+
+  <section class="block"><h2>二、填空题</h2>
+  <div class="qlist">
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·21</span><span class="qno">第 1 题</span></div>
+      <div class="qstem">1.00 kg 的空气吸热 2.06×10⁵ J，内能增加 4.18×10⁵ J，则它对外做功为（　）。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：−2.12×10⁵ J。W=Q−ΔE=2.06×10⁵−4.18×10⁵=−2.12×10⁵ J。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·22</span><span class="qno">第 2 题</span></div>
+      <div class="qstem">在 1 atm、27℃ 时，一立方米体积中理想气体的分子数 n=（　）个；分子热运动的平均平动动能 ε̄_kt=（　）J。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：n=2.45×10²⁵ 个；ε̄_kt=6.21×10⁻²¹ J。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·23</span><span class="qno">第 3 题</span></div>
+      <div class="qstem">在等压膨胀的过程中，氢气（可看作是刚性双原子分子理想气体）从外界吸收的热量有百分之几用于对外做功（　）%，有百分之几用于增加内能（　）%。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：28.6%；71.4%。双原子 C_p=(7/2)R，W/Q=R/(7R/2)=2/7≈28.6%。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·24</span><span class="qno">第 4 题</span></div>
+      <div class="qstem">有一卡诺热机，其高温热源和低温热源的温度分别为 T₁ 和 T₂，若热机每一循环从高温热源吸收的热量为 Q，则该热机每一循环向低温热源放出的热量为（　）。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：QT₂/T₁。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·25</span><span class="qno">第 5 题</span></div>
+      <div class="qstem">3 mol 的理想气体开始时处在压强 p₁=6 atm、温度 T₁=500 K 的平衡态。经过一个等温过程，压强变为 p₂=3 atm。该气体在此等温过程中吸收的热量为 Q=（　）J。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：8.64×10³ J。Q=νRT·ln(p₁/p₂)=3×8.31×500×ln2≈8.64×10³ J。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·26</span><span class="qno">第 6 题</span></div>
+      <div class="qstem">设 f(v) 为麦克斯韦速率分布函数，N 为总分子数，则 ∫(v₁→v₂) Nf(v)dv 表示（　）。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：分子速率介于 v₁~v₂ 区间内的分子数。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·27</span><span class="qno">第 7 题</span></div>
+      <div class="qstem">一定量理想气体，从 A 状态 (3p₁, V₁) 经历如图所示的直线过程变到 B 状态 (p₁, 3V₁)，则 AB 过程中系统做功 W=（　），吸热 Q=（　）。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：W=4p₁V₁；Q=4p₁V₁。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·28</span><span class="qno">第 8 题</span></div>
+      <div class="qstem">根据以下理想气体的三种状态变化的关系，指出它们各表示什么热力学过程。(1) pdV=(m/M)RdT 表示（　）过程；(2) Vdp=(m/M)RdT 表示（　）过程；(3) pdV+Vdp=0 表示（　）过程。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：(1)等压；(2)等体；(3)等温。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·29</span><span class="qno">第 9 题</span></div>
+      <div class="qstem">有 1 mol 水蒸气可视作理想气体（水分子视为刚性分子），在等压膨胀过程中对外作功 W，则其温度变化 ΔT=（　）；从外界吸取的热量 Q_p=（　）。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：ΔT=W/R；Q_p=4W。（水分子 i=6，C_p=4R）</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·30</span><span class="qno">第 10 题</span></div>
+      <div class="qstem">一篮球中充有氮气 8.5 g，温度为 17℃，当篮球在空气中以 65 km/h 匀速飞行时，球内氮气的内能为（　）J。（R=8.31 J·mol⁻¹·K⁻¹，不考虑振动自由度）</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：1.83×10³ J。氮气双原子 i=5，E=(5/2)(m/M)RT=(5/2)×(8.5/28)×8.31×290≈1.83×10³ J。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·31</span><span class="qno">第 11 题</span></div>
+      <div class="qstem">将热量传给一定质量的理想气体。(1)若气体体积不变，热量转化为（　）；(2)若温度不变，热量转化为（　）；(3)若压强不变，热量转化为（　）。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：(1)气体的内能；(2)气体对外所做的功；(3)内能和对外所做的功。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·32</span><span class="qno">第 12 题</span></div>
+      <div class="qstem">温度为 100℃ 时理想气体的平均平动动能是（　）J。（玻耳兹曼常量 k=1.38×10⁻²³ J·K⁻¹）</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：7.72×10⁻²¹ J。ε̄=(3/2)kT=(3/2)×1.38×10⁻²³×373≈7.72×10⁻²¹ J。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·33</span><span class="qno">第 13 题</span></div>
+      <div class="qstem">若理想气体的体积为 V，压强为 P，温度为 T，一个分子的质量为 m，k 为玻尔兹曼常量，则该理想气体的分子数为（　）。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：PV/(kT)。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·34</span><span class="qno">第 14 题</span></div>
+      <div class="qstem">理想气体的状态发生变化时，其内能的改变量只决定于（　），而与（　）无关。使系统的内能增加，可以通过（　）或（　）两种方式，或两种方式兼用。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：始末状态；过程；做功；热传递。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·35</span><span class="qno">第 15 题</span></div>
+      <div class="qstem">两瓶不同种类的理想气体，温度和压强相同，但是体积不同，则它们分子的平均平动动能（　），单位体积内分子的总平动动能（　）。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：相等；相等。平均平动动能只与温度有关；压强相同则单位体积分子总平动动能相同。</div></details>
+    </div>
+  </div>
+  </section>
+
+  <nav class="chapnav">
+    <a href="topic-02.html">← 二、振动和波动</a>
+    <a class="next" href="topic-04.html">四、电磁学 →</a>
+  </nav>
+</main>
+<footer class="footer">大学物理 A 期末复习 · 热学单元</footer>
+</body>
+</html>

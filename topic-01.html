@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>一、力学 · 大学物理 A 复习</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">大学物理 A · 期末复习</a>
+  <div class="topnav"><a href="index.html">首页目录</a><a href="index.html#cheatsheet">剔除说明</a></div>
+</header>
+<div class="tabs">
+  <a class="tab active" href="topic-01.html">力学</a>
+  <a class="tab" href="topic-02.html">振动波动</a>
+  <a class="tab" href="topic-03.html">热学</a>
+  <a class="tab" href="topic-04.html">电磁学</a>
+  <a class="tab" href="topic-05.html">波动光学</a>
+  <a class="tab" href="topic-06.html">量子物理</a>
+  <a class="tab" href="subjective.html">★重点主观题</a>
+</div>
+<main class="wrap">
+  <section class="chapter-head"><span class="chapnum">01</span><h1>一、力学</h1></section>
+  <p class="chapter-desc">质点运动学、牛顿定律、动量与能量守恒、刚体转动。已剔除超纲题：11、21、23。</p>
+
+  <section class="block"><h2>考点讲解</h2>
+    <p><strong class="term">牛顿第二定律：</strong><span class="formula">F = ma</span>，是动力学核心；变力问题需分离变量积分。</p>
+    <p><strong class="term">动量定理与守恒：</strong>合外力为零时系统动量守恒；冲量等于动量增量。</p>
+    <p><strong class="term">动能定理与机械能守恒：</strong>只有保守内力做功时机械能守恒；外力和非保守内力都不做功是机械能守恒的条件。</p>
+    <p><strong class="term">刚体转动：</strong>转动惯量 <span class="formula">J</span>、角动量守恒（合外力矩为零时 <span class="formula">Jω</span> 不变）、角动量定理。</p>
+    <p><strong class="term">质心运动：</strong>平抛/斜抛运动、收尾速度（阻力与速度成正比时 <span class="formula">v = mg/k</span>）。</p>
+  </section>
+
+  <section class="block"><h2>做题技巧</h2>
+    <ol class="tips">
+      <li>轨迹类型题：把参数方程 x(t)、y(t) 联立消去 t，看 x-y 关系是直线/抛物线/其他。</li>
+      <li>机械能守恒条件判断题：记住「外力和非保守内力都不做功」才是充分条件，合外力为零≠守恒。</li>
+      <li>收尾速度：阻力 f=kv 时，匀速条件 mg=kv，得 v=mg/k。</li>
+      <li>圆周运动最低点：绳拉力 T=mg+mv²/R，必大于重力。</li>
+      <li>角动量守恒：刚体碰撞、啮合类题用 J₁ω₁=J₂ω₂。</li>
+    </ol>
+  </section>
+
+  <section class="block"><h2>一、单选题（已剔除 11、21）</h2>
+  <div class="qlist">
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·1</span><span class="qno">第 1 题</span></div>
+      <div class="qstem">一质点在两恒力的作用下，位移为 Δr⃗ = 3i⃗ + 8j⃗（SI），在此过程中动能增量为 24 J，已知其中一恒力 F⃗ = 12i⃗ − 3j⃗（SI），则另一恒力所做的功为（　）</div>
+      <ul class="opts"><li>A、24 J</li><li>B、18 J</li><li>C、6 J</li><li>D、12 J</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：D。合力做功 = 24 J，已知力做功 = 12·3 + (−3)·8 = 36 − 24 = 12 J，故另一力做功 24 − 12 = 12 J。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·2</span><span class="qno">第 2 题</span></div>
+      <div class="qstem">一个在 xy 平面上运动的质点，其运动方程为 x = 3t + 3，y = t² + 6t − 7，该质点的运动轨迹是（　）</div>
+      <ul class="opts"><li>A、抛物线</li><li>B、双曲线</li><li>C、三次曲线</li><li>D、直线</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：A。由 x=3t+3 得 t=(x−3)/3，代入 y 得 y 是 x 的二次函数，故为抛物线。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·3</span><span class="qno">第 3 题</span></div>
+      <div class="qstem">对于一个质点系，要维持其机械能守恒，则要求系统所受的（　）</div>
+      <ul class="opts"><li>A、合外力为 0</li><li>B、外力和非保守内力都不做功</li><li>C、合外力不做功</li><li>D、外力和保守内力都不做功</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：B。机械能守恒条件：外力和非保守内力都不做功。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·4</span><span class="qno">第 4 题</span></div>
+      <div class="qstem">一个质点作圆周运动，其角坐标 θ = (ω₀/k)(1 − e^(−kt))，ω₀、k 为正常量，则其角速度 ω 与角加速度 β 之间的关系是（　）</div>
+      <ul class="opts"><li>A、β = −kω₀</li><li>B、β = −kω</li><li>C、β = ω₀/(kω)</li><li>D、β = (ω₀/k)(1 − kω)</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：B。ω = dθ/dt = ω₀e^(−kt)，β = dω/dt = −kω₀e^(−kt) = −kω。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·5</span><span class="qno">第 5 题</span></div>
+      <div class="qstem">质量为 m 的质点在某高度水平抛出，所受到的阻力为 f⃗ = −kv⃗，则质点运动的微分方程为（　）</div>
+      <ul class="opts"><li>A、−m(d²x/dt²) = −k(dx/dt)，−m(d²y/dt²) = mg + k(dy/dt)</li><li>B、m(d²x/dt²) = −k(dx/dt)，m(d²y/dt²) = −mg − k(dy/dt)</li><li>C、m(d²x/dt²) = −k(dx/dt)，m(d²y/dt²) = −mg + k(dy/dt)</li><li>D、m(d²x/dt²) = k(dx/dt)，−m(d²y/dt²) = −mg + k(dy/dt)</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：B。x 方向仅受阻力：m(d²x/dt²)=−k(dx/dt)；y 方向受重力与阻力（向上为正时 f 向下与 v 反向）：m(d²y/dt²)=−mg−k(dy/dt)。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·6</span><span class="qno">第 6 题</span></div>
+      <div class="qstem">一质量为 m 的物体，位于质量可忽略的直立弹簧正上方高度 h 处，从静止开始落向弹簧，弹簧劲度系数为 k，不考虑空气阻力，则物体下降过程中的最大动能是（　）</div>
+      <ul class="opts"><li>A、mgh + m²g²/(4k)</li><li>B、mgh + m²g²/(2k)</li><li>C、mgh + m²g²/k</li><li>D、mgh + 2m²g²/k</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：B。物体在加速度为零（mg=kx）时动能最大，由能量关系可得 E_k = mgh + m²g²/(2k)。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·7</span><span class="qno">第 7 题</span></div>
+      <div class="qstem">质量 m₁ 和 m₂（m₁ &gt; m₂）的重物由轻绳系在定滑轮两边，滑轮质量及轴上摩擦均不计，此时两重物加速度均为 a。若用竖直向下的恒力 F = m₁g 代替 m₁，测得 m₂ 的加速度大小为 a′，则（　）</div>
+      <ul class="opts"><li>A、a′ = a</li><li>B、a′ &gt; a</li><li>C、a′ &lt; a</li><li>D、不能确定</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：B。用恒力 F=m₁g 代替后，m₁ 不再有加速度，绳中张力更大，故 m₂ 加速度更大。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·8</span><span class="qno">第 8 题</span></div>
+      <div class="qstem">质点沿 x 轴的运动规律为 x = t² − 4t + 5，则在 0~3 s 内，它的（　）</div>
+      <ul class="opts"><li>A、路程和位移都是 3 m</li><li>B、路程和位移都是 −3 m</li><li>C、路程是 3 m，位移是 −3 m</li><li>D、路程是 5 m，位移是 −3 m</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：D。x(0)=5，x(3)=9−12+5=2，位移=2−5=−3 m。v=2t−4，t=2 时速度反向，路程=5 m。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·9</span><span class="qno">第 9 题</span></div>
+      <div class="qstem">一圆盘半径为 R，绕过其中心且垂直于盘面的水平轴转动，角速度为 ω，因盘缺陷导致盘边缘破裂，恰好沿竖直向上抛出一质量为 m 的小块，问其上抛至最高点的时间（　）</div>
+      <ul class="opts"><li>A、Rω² − g</li><li>B、ωRg</li><li>C、g/(ωR)</li><li>D、ωR/g</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：D。小块初速度 v=ωR（竖直向上），达最高点时间 t=v/g=ωR/g。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·10</span><span class="qno">第 10 题</span></div>
+      <div class="qstem">用柔软细绳系一小球使其在竖直平面内作圆周运动，当小球运动到最低点时（　）</div>
+      <ul class="opts"><li>A、小球将受到重力、绳的拉力和向心力的作用</li><li>B、小球将受到重力、绳的拉力和离心力的作用</li><li>C、绳子的拉力应大于小球受到的重力</li><li>D、小球可能处于受力平衡状态</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：C。最低点向心力向上，T−mg=mv²/R，故 T&gt;mg。向心力/离心力不是真实受力。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·12</span><span class="qno">第 11 题</span></div>
+      <div class="qstem">质量为 m 的物体从空中下落，受到与其速度正比、比例系数为 k（k&gt;0）的阻力作用。经加速后作匀速下落，则该匀速运动的速度（收尾速度）大小为（　）</div>
+      <ul class="opts"><li>A、√(mg/k)</li><li>B、mg/k</li><li>C、gk</li><li>D、√(gk)</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：B。匀速时 mg=kv，得 v=mg/k。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·13</span><span class="qno">第 12 题</span></div>
+      <div class="qstem">圆锥摆，上端固定，下端小球以速率 v₀ 在水平面上作匀速圆周运动。小球质量为 m，在小球运动半个圆周的过程中（　）</div>
+      <ul class="opts"><li>A、重力的冲量大小为 2mv₀</li><li>B、绳中张力的冲量大小为 2mv₀</li><li>C、小球受的合力冲量大小为 2mv₀</li><li>D、合力的冲量为零</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：C。半周后速度反向，动量变化为 2mv₀，合力冲量 = 动量变化 = 2mv₀。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·14</span><span class="qno">第 13 题</span></div>
+      <div class="qstem">关于合力对物体速度的影响，下列说法错误的是（　）</div>
+      <ul class="opts"><li>A、若合力方向跟速度方向总是垂直，则速率不变，方向变化</li><li>B、若合力方向与速度方向夹角为锐角，则速率增大，方向也变化</li><li>C、若合力方向与速度方向夹角为钝角，则速率减小，方向也变化</li><li>D、若合力方向与速度方向在同一直线上，则速度方向不改变，只速度大小变化</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：D。合力与速度共线时，若反向则物体先减速后反向，速度方向会改变，故 D 错误。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·15</span><span class="qno">第 14 题</span></div>
+      <div class="qstem">已知一质量为 10 kg 的质点从静止开始作直线运动，其加速度为 a=(3t+4) m/s²，当其速度为 14 m/s 时，所受合力的大小为（　）</div>
+      <ul class="opts"><li>A、20 N</li><li>B、40√2 N</li><li>C、100 N</li><li>D、8 N</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：C。v=∫(3t+4)dt=1.5t²+4t=14，解得 t=2 s，此时 a=10 m/s²，F=ma=100 N。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·16</span><span class="qno">第 15 题</span></div>
+      <div class="qstem">一个质点作匀加速直线运动，其位置 x 与时间 t 的关系曲线如图所示，则当质点的速率最大时，它在（　）</div>
+      <ul class="opts"><li>A、3 点处</li><li>B、2、4 点处</li><li>C、1、5 点处</li><li>D、无法确定</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：C。x-t 曲线斜率最大处速率最大，1、5 点处斜率最大。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·17</span><span class="qno">第 16 题</span></div>
+      <div class="qstem">从水平地面上斜抛出一球，初速度 v⃗ᵢ，落地末速度 v⃗_f，忽略空气阻力，则下列哪个图正确表示了速度矢量的演变过程？（　）</div>
+      <ul class="opts"><li>A、…</li><li>B、…</li><li>C、…</li><li>D、…</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：D。斜抛运动水平速度分量不变，竖直分量先减小后反向增大，速度矢量末端沿竖直直线变化。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·18</span><span class="qno">第 17 题</span></div>
+      <div class="qstem">刚体角动量守恒的充要条件是（　）</div>
+      <ul class="opts"><li>A、刚体所受合外力矩为零</li><li>B、刚体所受的合外力和合外力矩均为零</li><li>C、刚体不受外力矩的作用</li><li>D、刚体的转动惯量和角速度均保持不变</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：A。角动量守恒的充要条件是合外力矩为零。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·19</span><span class="qno">第 18 题</span></div>
+      <div class="qstem">经典力学适用于以下哪种情况？（　）</div>
+      <ul class="opts"><li>A、物体高速运动（接近光速）</li><li>B、物体低速运动（远低于光速）</li><li>C、强引力场</li><li>D、量子尺度</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：B。经典力学适用于低速、宏观、弱引力场的情形。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·20</span><span class="qno">第 19 题</span></div>
+      <div class="qstem">作匀速圆周运动的物体运动一周后回到原处，这一周期内物体（　）</div>
+      <ul class="opts"><li>A、动量守恒，合外力的冲量为零</li><li>B、动量不守恒，合外力的冲量不为零</li><li>C、动量变化为零，合外力的冲量为零</li><li>D、动量变化为零，合外力的冲量不为零</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：C。回到原处速度矢量相同，动量变化为零，故合外力冲量为零。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">单选·22</span><span class="qno">第 20 题</span></div>
+      <div class="qstem">下列说法正确的是（　）</div>
+      <ul class="opts"><li>A、运动的物体有惯性，静止的物体没有惯性</li><li>B、物体不受外力作用时，必定静止</li><li>C、物体作圆周运动时，合外力不可能是恒量</li><li>D、牛顿运动定律只适用于低速微观物体</li></ul>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：C。圆周运动向心力方向不断改变，合外力必为变力，不可能是恒量。</div></details>
+    </div>
+  </div>
+  </section>
+
+  <section class="block"><h2>二、填空题（已剔除 23）</h2>
+  <div class="qlist">
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·24</span><span class="qno">第 1 题</span></div>
+      <div class="qstem">两个质量分别为 m₁ 和 m₂ 的物体用轻绳挂在轻质定滑轮两端，有 m₁ = 2m₂，如果将 m₂ 的物体直接改为用手作用在绳子上，为了使 m₁ 获得相同的运动状态，则手需要用（　）向下的力。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：(2/3)m₁g（即 4m₂g/3）。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·25</span><span class="qno">第 2 题</span></div>
+      <div class="qstem">作用在质量为 5 kg 物体上的力，在 4 s 内均匀地从零增加到 20 N，使物体沿力的方向由静止开始作加速直线运动，则物体在第 3 秒末的速度大小为（　）。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：4.5 m/s。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·26</span><span class="qno">第 3 题</span></div>
+      <div class="qstem">一质点的位置矢量 r⃗(t) = x(t)i⃗ + y(t)j⃗，则 r(t)=√(x(t)²+y(t)²)，那么速度、加速度的大小用 v(t)=dr/dt 和 a(t)=d²r/dt² 来计算对吗？（　）（填：对或不对）；你认为 v(t)=（　） a(t)=（　）</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：不对；v(t)=√((dx/dt)²+(dy/dt)²)；a(t)=√((d²x/dt²)²+(d²y/dt²)²)。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·27</span><span class="qno">第 4 题</span></div>
+      <div class="qstem">一个质量 m=2 kg 的物体在两个分力的作用下，从静止开始运动，一个分力为 F₁⃗ = 2ti⃗ − 14j⃗ + 3t²k⃗，另一个分力为 F₂⃗ = −i⃗ + 5t²j⃗，则第 2 秒末物体的速度为（　）</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：i⃗ − (22/3)j⃗ + 4k⃗（m/s）。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·28</span><span class="qno">第 5 题</span></div>
+      <div class="qstem">质量为 m₁、m₂（m₂&gt;m₁）的两木板，用轻弹簧连在一起，放在地面上，则至少需用压力 F=（　）加于上板，才能在该力撤去后，恰好能使 m₂ 离开地面。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：(m₁+m₂)g。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·29</span><span class="qno">第 6 题</span></div>
+      <div class="qstem">有一质量为 5 kg 的质点，在如图所示的合力作用下从静止开始做一维直线运动，则速度的最大值为（　）</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：5 m/s。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·30</span><span class="qno">第 7 题</span></div>
+      <div class="qstem">一均匀飞轮以角速度 ω₀ 绕光滑水平轴旋转，相对该轴的转动惯量为 J₁。该飞轮与另一静止均匀飞轮快速啮合，并绕同一转轴转动，另一飞轮相对该转轴的转动惯量 J₂=J₁/3，则啮合后两个飞轮共同的角速度 ω=（　）</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：(3/4)ω₀。角动量守恒：J₁ω₀=(J₁+J₂)ω，得 ω=J₁ω₀/(J₁+J₁/3)=(3/4)ω₀。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·31</span><span class="qno">第 8 题</span></div>
+      <div class="qstem">物体惯性的大小取决于物体的（　）</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：质量。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag fill">填空·32</span><span class="qno">第 9 题</span></div>
+      <div class="qstem">假如地球的质量变小为原来的一半，其余保持不变，则地球上的重力加速度变为原来的（　）</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">答案：1/2。g=GM/R²，M 减半则 g 减半。</div></details>
+    </div>
+  </div>
+  </section>
+
+  <nav class="chapnav">
+    <a class="disabled">← 已是第一个单元</a>
+    <a class="next" href="topic-02.html">二、振动和波动 →</a>
+  </nav>
+</main>
+<footer class="footer">大学物理 A 期末复习 · 力学单元</footer>
+</body>
+</html>

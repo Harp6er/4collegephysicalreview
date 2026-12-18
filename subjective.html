@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>重点主观题专题 · 大学物理 A 复习</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">大学物理 A · 期末复习</a>
+  <div class="topnav"><a href="index.html">首页目录</a><a href="index.html#cheatsheet">剔除说明</a></div>
+</header>
+<div class="tabs">
+  <a class="tab" href="topic-01.html">力学</a>
+  <a class="tab" href="topic-02.html">振动波动</a>
+  <a class="tab" href="topic-03.html">热学</a>
+  <a class="tab" href="topic-04.html">电磁学</a>
+  <a class="tab" href="topic-05.html">波动光学</a>
+  <a class="tab" href="topic-06.html">量子物理</a>
+  <a class="tab active" href="subjective.html">★重点主观题</a>
+</div>
+<main class="wrap">
+  <section class="chapter-head"><span class="chapnum">★</span><h1>重点主观题专题</h1></section>
+  <p class="chapter-desc">课后作业题中重点复习的主观题（含参考答案，已上传）。这是计算题的主要来源，务必掌握解题步骤。</p>
+
+  <section class="block"><h2>解题步骤总览</h2>
+    <ol class="tips">
+      <li><strong>牛顿定律（变力）：</strong>受力分析 → 列牛顿方程 → 分离变量积分。</li>
+      <li><strong>动量守恒 + 机械能守恒（子弹摆）：</strong>碰撞过程动量守恒 → 摆动过程机械能守恒 → 联立求解。</li>
+      <li><strong>刚体转动惯量（滑轮）：</strong>对重物列牛顿定律、对滑轮列转动定律 → 结合运动学关系求解 J。</li>
+      <li><strong>角动量守恒 + 机械能守恒（子弹击摆）：</strong>碰撞过程角动量守恒 → 转动过程机械能守恒。</li>
+      <li><strong>振动（子弹+木块）：</strong>动量守恒求初速度 → 由初始条件定振幅、初相 → 写振动方程。</li>
+      <li><strong>波动方程：</strong>由已知条件定 ω、k、初相 → 写出波函数。</li>
+      <li><strong>热力学第一定律（等压）：</strong>Q=ΔE+W，用摩尔热容与状态方程求解。</li>
+      <li><strong>高斯定理（球/圆柱对称）：</strong>选合适高斯面 → 求 E 分布 → 由积分求电势。</li>
+      <li><strong>安培力：</strong>对称性分析 → 求各段受力 → 矢量合成。</li>
+      <li><strong>双缝/薄膜干涉：</strong>套干涉加强/减弱条件求解。</li>
+    </ol>
+  </section>
+
+  <section class="block"><h2>一、力学（牛顿定律、动量与能量、刚体）</h2>
+  <div class="qlist">
+    <div class="qcard"><div class="qhead"><span class="qtag">力学·变力</span><span class="qno">题 1</span></div>
+      <div class="qstem">变力作用下质点运动：根据牛顿运动定律列方程，分离变量后积分求解速度、位移或时间。</div>
+      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：根据牛顿运动定律有 F = ma = m·dv/dt；对上式分离变量后积分，即可求出速度与时间、位移的关系。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">力学·子弹摆</span><span class="qno">题 2</span></div>
+      <div class="qstem">子弹射入摆锤（悬挂摆）：求子弹所需速率的最小值，使摆锤恰能在竖直平面内做圆周运动。</div>
+      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：由水平方向的动量守恒定律有 mv₀=(m+M)v。为使摆锤恰好能在竖直平面内做圆周运动，在最高点时摆线中张力为 0，由牛顿定律得 (m+M)v_顶²/L=(m+M)g。又摆锤在竖直平面内作圆周运动过程中满足机械能守恒定律。解上述三个方程，可得子弹所需速率的最小值。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">力学·刚体转动</span><span class="qno">题 3</span></div>
+      <div class="qstem">重物通过轻绳绕在飞轮（定滑轮）上：求飞轮的转动惯量 J。</div>
+      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：对重物由牛顿定律 mg−T=ma；对飞轮由转动定律 TR=Jβ。由于绳子不可伸长，有 a=Rβ。重物作匀加速下落，由运动学关系 h=½at²。由上述各式可解得飞轮的转动惯量 J。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">力学·角动量</span><span class="qno">题 4</span></div>
+      <div class="qstem">子弹击中悬挂的摆（绕固定轴转动）：求摆动相关量。</div>
+      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：取子弹与摆为系统，根据系统的角动量守恒有 mv₀L=(J+m′L²)ω。摆在转动过程中机械能守恒，选摆锤位于最低点时的位置为势能零点，有 ½(J+m′L²)ω²=(m+m′)gh。解得相关量。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">力学·振动</span><span class="qno">题 5</span></div>
+      <div class="qstem">子弹射入弹簧振子的木块：求振动方程。</div>
+      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：振动系统的角频率为 ω=√(k/(m+M))。由动量守恒定律得振动的初始速度即子弹和木块的共同运动初速度 v₀=mv/(m+M)。由初始条件（初速度、初位移）定振幅与初相，作旋转矢量图可知初相位，则简谐运动方程为 x=Acos(ωt+φ)。</div></details>
+    </div>
+  </div>
+  </section>
+
+  <section class="block"><h2>二、振动和波动（波动方程）</h2>
+  <div class="qlist">
+    <div class="qcard"><div class="qhead"><span class="qtag">波动·波函数</span><span class="qno">题 6</span></div>
+      <div class="qstem">由波源或某点振动情况，求平面简谐波的波动方程及各点初相。</div>
+      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：（1）由已知条件确定振幅 A、角频率 ω、波数 k 与初相；（2）若以波源为坐标原点，则波动方程为 y=Acos(ωt∓kx+φ)；它们的初相分别为各点对应的相位常数。</div></details>
+    </div>
+  </div>
+  </section>
+
+  <section class="block"><h2>三、热学（热力学第一定律）</h2>
+  <div class="qlist">
+    <div class="qcard"><div class="qhead"><span class="qtag">热学·等压过程</span><span class="qno">题 7</span></div>
+      <div class="qstem">等压过程中气体吸热、对外做功与内能变化的计算。</div>
+      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：在等压过程中 W=pΔV=νRΔT；根据热力学第一定律 Q=ΔE+W。氧气为双原子分子，其等体摩尔热容 C_V=(5/2)R，内能增量 ΔE=νC_VΔT。结合状态方程即可求出各量。</div></details>
+    </div>
+  </div>
+  </section>
+
+  <section class="block"><h2>四、电磁学（高斯定理、电势、安培力）</h2>
+  <div class="qlist">
+    <div class="qcard"><div class="qhead"><span class="qtag">电磁·球对称</span><span class="qno">题 8</span></div>
+      <div class="qstem">均匀带电球体：求球内、球外电场强度分布。</div>
+      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：以带电球的球心为中心作同心球面为高斯面，由高斯定理 ∮E·dS=Q/ε₀。设球体带正电荷，电场强度方向沿径向朝外。球内（r&lt;R）：E=Qr/(4πε₀R³)；球外（r&gt;R）：E=Q/(4πε₀r²)。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">电磁·球壳</span><span class="qno">题 9</span></div>
+      <div class="qstem">同心球面（球壳）带电：求各区域电场分布与电势分布、两球面间电势差。</div>
+      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：（1）电场分布呈球对称，取同心球面为高斯面，由高斯定理根据不同半径的高斯面内的电荷分布，解得各区域内的电场分布。（2）由电场强度与电势的积分关系 V_B−V_A=−∫E·dl，可得各相应区域内的电势分布；两球面间的电势差由积分求得。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">电磁·柱对称</span><span class="qno">题 10</span></div>
+      <div class="qstem">同轴圆柱面（圆柱电容器）：求两圆柱面之间的电场强度与电势差。</div>
+      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：（1）作同轴圆柱面为高斯面，根据高斯定理有 E·2πrL=Q/ε₀，可得两圆柱面之间的电场强度 E=λ/(2πε₀r)（λ 为单位长度电荷）。（2）根据电势差的定义 V=∫E·dr，解得两圆柱面间电势差。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">电磁·安培力</span><span class="qno">题 11</span></div>
+      <div class="qstem">无限长直导线旁的矩形载流线圈：求线圈所受的安培力。</div>
+      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：矩形上、下两段导线所受安培力大小相等、方向相反，对不变形的矩形回路来说两力的矢量和为零。左右两边受力 F=μ₀I₁I₂L/(2πr)。线框所受总的安培力为左右两边力之差，合力的方向朝左，指向导线。</div></details>
+    </div>
+  </div>
+  </section>
+
+  <section class="block"><h2>五、波动光学（干涉）</h2>
+  <div class="qlist">
+    <div class="qcard"><div class="qhead"><span class="qtag">光学·双缝</span><span class="qno">题 12</span></div>
+      <div class="qstem">杨氏双缝干涉：已知中央明纹两侧第 k 级明纹间距，求双缝间距或波长。</div>
+      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：中央明条纹两侧第五级明纹间距为 Δx = 2k·(Dλ/d)，则双缝间距 d = 2kDλ/Δx（或由 Δx 反解波长 λ）。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">光学·薄膜</span><span class="qno">题 13</span></div>
+      <div class="qstem">肥皂膜（薄膜）干涉：判断反射光呈现的颜色。</div>
+      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：由反射光干涉加强条件 2ne+λ/2=kλ（考虑半波损失）。对紫色（λ≈400 nm）与红色（λ≈700 nm）分别判断是否满足加强条件。若紫色、红色均加强，所以肥皂膜的正面呈紫红色。</div></details>
+    </div>
+  </div>
+  </section>
+
+  <nav class="chapnav">
+    <a href="topic-06.html">← 六、量子物理</a>
+    <a class="disabled">已是最后专题</a>
+  </nav>
+</main>
+<footer class="footer">大学物理 A 期末复习 · 重点主观题专题</footer>
+</body>
+</html>
