@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>重点主观题专题 · 大学物理 A 复习</title>
+<title>课后作业题（大题） · 大学物理 A 复习</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -18,100 +18,183 @@
   <a class="tab" href="topic-04.html">电磁学</a>
   <a class="tab" href="topic-05.html">波动光学</a>
   <a class="tab" href="topic-06.html">量子物理</a>
-  <a class="tab active" href="subjective.html">★重点主观题</a>
+  <a class="tab active" href="subjective.html">★大题</a>
 </div>
 <main class="wrap">
-  <section class="chapter-head"><span class="chapnum">★</span><h1>重点主观题专题</h1></section>
-  <p class="chapter-desc">课后作业题中重点复习的主观题（含参考答案，已上传）。这是计算题的主要来源，务必掌握解题步骤。</p>
+  <section class="chapter-head"><span class="chapnum">★</span><h1>课后作业题（大题）</h1></section>
+  <p class="chapter-desc">以《大物A_作业题》与《大物A_作业题参考答案》为准，覆盖各章重点主观题（计算题）。答案默认折叠，建议先自己做再核对。</p>
 
-  <section class="block"><h2>解题步骤总览</h2>
-    <ol class="tips">
-      <li><strong>牛顿定律（变力）：</strong>受力分析 → 列牛顿方程 → 分离变量积分。</li>
-      <li><strong>动量守恒 + 机械能守恒（子弹摆）：</strong>碰撞过程动量守恒 → 摆动过程机械能守恒 → 联立求解。</li>
-      <li><strong>刚体转动惯量（滑轮）：</strong>对重物列牛顿定律、对滑轮列转动定律 → 结合运动学关系求解 J。</li>
-      <li><strong>角动量守恒 + 机械能守恒（子弹击摆）：</strong>碰撞过程角动量守恒 → 转动过程机械能守恒。</li>
-      <li><strong>振动（子弹+木块）：</strong>动量守恒求初速度 → 由初始条件定振幅、初相 → 写振动方程。</li>
-      <li><strong>波动方程：</strong>由已知条件定 ω、k、初相 → 写出波函数。</li>
-      <li><strong>热力学第一定律（等压）：</strong>Q=ΔE+W，用摩尔热容与状态方程求解。</li>
-      <li><strong>高斯定理（球/圆柱对称）：</strong>选合适高斯面 → 求 E 分布 → 由积分求电势。</li>
-      <li><strong>安培力：</strong>对称性分析 → 求各段受力 → 矢量合成。</li>
-      <li><strong>双缝/薄膜干涉：</strong>套干涉加强/减弱条件求解。</li>
-    </ol>
-  </section>
-
-  <section class="block"><h2>一、力学（牛顿定律、动量与能量、刚体）</h2>
+  <section class="block"><h2>第一章 · 质点运动学</h2>
   <div class="qlist">
-    <div class="qcard"><div class="qhead"><span class="qtag">力学·变力</span><span class="qno">题 1</span></div>
-      <div class="qstem">变力作用下质点运动：根据牛顿运动定律列方程，分离变量后积分求解速度、位移或时间。</div>
-      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：根据牛顿运动定律有 F = ma = m·dv/dt；对上式分离变量后积分，即可求出速度与时间、位移的关系。</div></details>
+    <div class="qcard"><div class="qhead"><span class="qtag">运动学·1</span><span class="qno">题 1</span></div>
+      <div class="qstem">已知质点沿 x 轴作直线运动，其运动方程 x = 2 + 6t² − 2t³（SI）。求：（1）质点在运动开始后 4.0 s 内的位移的大小；（2）质点在该时间内所通过的路程；（3）t = 4.0 s 时质点的速度和加速度。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：（1）位移 Δx = x₄ − x₀ = −32 m（x₀=2，x₄=2+96−128=−30，Δx=−32 m）。<br>（2）由 dx/dt = 0 得换向时刻 t = 2.0 s。Δx₁ = x₂−x₀ = 8.0 m，Δx₂ = x₄−x₂ = −40 m，故路程 s = |Δx₁|+|Δx₂| = 48 m。<br>（3）v = dx/dt = 12t − 6t²，t=4 s 时 v = −48 m/s；a = d²x/dt² = 12 − 12t，t=4 s 时 a = −36 m/s²。</div></details>
     </div>
-    <div class="qcard"><div class="qhead"><span class="qtag">力学·子弹摆</span><span class="qno">题 2</span></div>
-      <div class="qstem">子弹射入摆锤（悬挂摆）：求子弹所需速率的最小值，使摆锤恰能在竖直平面内做圆周运动。</div>
-      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：由水平方向的动量守恒定律有 mv₀=(m+M)v。为使摆锤恰好能在竖直平面内做圆周运动，在最高点时摆线中张力为 0，由牛顿定律得 (m+M)v_顶²/L=(m+M)g。又摆锤在竖直平面内作圆周运动过程中满足机械能守恒定律。解上述三个方程，可得子弹所需速率的最小值。</div></details>
+    <div class="qcard"><div class="qhead"><span class="qtag">运动学·2</span><span class="qno">题 2</span></div>
+      <div class="qstem">一石子从空中由静止下落，由于空气阻力，石子并非作自由落体运动，现测得其加速度为 a = A − Bv，A、B 为正恒量，求石子下落的速度和运动方程。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：选取石子下落方向为 y 轴正方向，下落起点为坐标原点。<br>a = dv/dt = A − Bv，分离变量 ∫₀ᵛ dv/(A−Bv) = ∫₀ᵗ dt，得速度 v = (A/B)(1 − e^(−Bt))。<br>再由 v = dy/dt，考虑初始条件积分得运动方程 y = (A/B)t + (A/B²)(e^(−Bt) − 1)。</div></details>
     </div>
-    <div class="qcard"><div class="qhead"><span class="qtag">力学·刚体转动</span><span class="qno">题 3</span></div>
-      <div class="qstem">重物通过轻绳绕在飞轮（定滑轮）上：求飞轮的转动惯量 J。</div>
-      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：对重物由牛顿定律 mg−T=ma；对飞轮由转动定律 TR=Jβ。由于绳子不可伸长，有 a=Rβ。重物作匀加速下落，由运动学关系 h=½at²。由上述各式可解得飞轮的转动惯量 J。</div></details>
-    </div>
-    <div class="qcard"><div class="qhead"><span class="qtag">力学·角动量</span><span class="qno">题 4</span></div>
-      <div class="qstem">子弹击中悬挂的摆（绕固定轴转动）：求摆动相关量。</div>
-      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：取子弹与摆为系统，根据系统的角动量守恒有 mv₀L=(J+m′L²)ω。摆在转动过程中机械能守恒，选摆锤位于最低点时的位置为势能零点，有 ½(J+m′L²)ω²=(m+m′)gh。解得相关量。</div></details>
-    </div>
-    <div class="qcard"><div class="qhead"><span class="qtag">力学·振动</span><span class="qno">题 5</span></div>
-      <div class="qstem">子弹射入弹簧振子的木块：求振动方程。</div>
-      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：振动系统的角频率为 ω=√(k/(m+M))。由动量守恒定律得振动的初始速度即子弹和木块的共同运动初速度 v₀=mv/(m+M)。由初始条件（初速度、初位移）定振幅与初相，作旋转矢量图可知初相位，则简谐运动方程为 x=Acos(ωt+φ)。</div></details>
+    <div class="qcard"><div class="qhead"><span class="qtag">运动学·3</span><span class="qno">题 3</span></div>
+      <div class="qstem">一质点沿半径为 R 的圆周运动，其路程用弧长 s 表示，s 随时间 t 的变化规律 s = v₀t − bt²/2，其中 v₀、b 都是正常数，求：(1) t 时刻质点的总加速度；(2) t 为何值时总加速度在数值上等于 b？(3) 总加速度的大小达到 b 值时，质点沿圆周已运行的圈数。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：(1) 速率 v = ds/dt = v₀ − bt（变速率圆周运动）。切向加速度 aₜ = dv/dt = −b；法向加速度 aₙ = v²/R = (v₀−bt)²/R。总加速度大小 a = √(aₜ²+aₙ²) = (1/R)√(R²b²+(v₀−bt)⁴)，方向与速度夹角 φ = tan⁻¹(aₙ/aₜ) = tan⁻¹[−(v₀−bt)²/(Rb)]。<br>(2) 令 a = b，即 (1/R)√(R²b²+(v₀−bt)⁴) = b，解出 t = v₀/b。<br>(3) 把 t 代入 s(t)，转过的圈数 N = s/(2πR) = v₀²/(4πRb)。</div></details>
     </div>
   </div>
   </section>
 
-  <section class="block"><h2>二、振动和波动（波动方程）</h2>
+  <section class="block"><h2>第二章 · 牛顿定律</h2>
   <div class="qlist">
-    <div class="qcard"><div class="qhead"><span class="qtag">波动·波函数</span><span class="qno">题 6</span></div>
-      <div class="qstem">由波源或某点振动情况，求平面简谐波的波动方程及各点初相。</div>
-      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：（1）由已知条件确定振幅 A、角频率 ω、波数 k 与初相；（2）若以波源为坐标原点，则波动方程为 y=Acos(ωt∓kx+φ)；它们的初相分别为各点对应的相位常数。</div></details>
+    <div class="qcard"><div class="qhead"><span class="qtag">牛顿定律·1</span><span class="qno">题 4</span></div>
+      <div class="qstem">一质量为 10 kg 的质点在力 F 的作用下沿 x 轴作直线运动，已知 F = 120t + 40，式中 F 单位为 N，t 单位为 s。在 t=0 时，质点位于 x = 5.0 m 处，其速度 v₀ = 6.0 m·s⁻¹。求质点在任意时刻的速度和位置。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：根据牛顿运动定律 F = m·dv/dt，即 120t + 40 = 10·dv/dt。分离变量积分（初始 t₀=0 时 v₀=6.0 m/s）：∫ᵥ₀ᵛ dv = ∫₀ᵗ (12.0t + 4.0) dt，得 v = 6.0 + 4.0t + 6.0t² (m/s)。<br>又 v = dx/dt，由初始条件 t₀=0 时 x₀=5.0 m，积分 ∫ₓ₀ˣ dx = ∫₀ᵗ (6.0+4.0t+6.0t²) dt，得 x = 5.0 + 6.0t + 2.0t² + 2.0t³ (m)。</div></details>
     </div>
   </div>
   </section>
 
-  <section class="block"><h2>三、热学（热力学第一定律）</h2>
+  <section class="block"><h2>第三章 · 动量守恒定律和能量守恒定律</h2>
   <div class="qlist">
-    <div class="qcard"><div class="qhead"><span class="qtag">热学·等压过程</span><span class="qno">题 7</span></div>
-      <div class="qstem">等压过程中气体吸热、对外做功与内能变化的计算。</div>
-      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：在等压过程中 W=pΔV=νRΔT；根据热力学第一定律 Q=ΔE+W。氧气为双原子分子，其等体摩尔热容 C_V=(5/2)R，内能增量 ΔE=νC_VΔT。结合状态方程即可求出各量。</div></details>
+    <div class="qcard"><div class="qhead"><span class="qtag">动量·1</span><span class="qno">题 5</span></div>
+      <div class="qstem">如图所示，在水平地面上，有一横截面 S = 0.20 m² 的直角弯管，管中有流速为 3.0 m/s 的水通过，求弯管所受力的大小和方向。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：在 Δt 时间内，从管一端流入的水的质量为 Δm = ρvSΔt，弯曲部分 AB 的水的动量增量为 ΔP = Δm(v⃗_B − v⃗_A) = ρvSΔt(v⃗_B − v⃗_A)。<br>根据动量定理 I⃗ = ΔP，得管壁对水的平均冲力 F⃗ = ΔP/Δt = ρvS(v⃗_B − v⃗_A)。水流对管壁作用力大小 F′ = −F = −2ρv²S = −2.5×10³ N，方向沿直角平分线指向弯管外侧。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">动量·2</span><span class="qno">题 6</span></div>
+      <div class="qstem">一物体按规律 x = ct³ 在媒质中作直线运动，式中 c 为常量，t 为时间。设媒质对物体的阻力正比于速度的平方，阻力系数为 k，试求物体由 x=0 运动到 x=l，阻力所做的功。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：v = dx/dt = 3ct²，由 x = ct³ 得 t = (x/c)^(1/3)。<br>阻力 f = kv² = 9kc²t⁴。<br>W = −∫₀ˡ f dx = −∫₀ˡ 9kc²t⁴ dx = −∫₀ˡ 9kc²(x/c)^(4/3) dx = −(27/7)kc^(2/3) l^(7/3)。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">动量·3</span><span class="qno">题 7</span></div>
+      <div class="qstem">质量为 m 的子弹 A，穿过如图所示的摆锤 B 后，速率由 v 减少到 v/2。已知摆锤的质量为 M，摆线长度为 l，如果摆锤能在竖直平面内完成一个完全的圆周运动，子弹速度 v 的最小值应为多少？</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：由水平方向的动量守恒定律：mv = m(v/2) + MV（V 为碰后摆锤速度）。<br>为使摆锤恰好能在竖直平面内做圆周运动，在最高点时摆线中张力为 0，由牛顿定律：Mg = MV_h²/l（V_h 为最高点速度）。<br>摆锤在竖直平面内运动过程满足机械能守恒：½MV² = 2Mgl + ½MV_h²。<br>联立三式，解得子弹所需速率最小值 v = (2M/m)√(5gl)。</div></details>
     </div>
   </div>
   </section>
 
-  <section class="block"><h2>四、电磁学（高斯定理、电势、安培力）</h2>
+  <section class="block"><h2>第四章 · 刚体和流体的运动</h2>
   <div class="qlist">
-    <div class="qcard"><div class="qhead"><span class="qtag">电磁·球对称</span><span class="qno">题 8</span></div>
-      <div class="qstem">均匀带电球体：求球内、球外电场强度分布。</div>
-      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：以带电球的球心为中心作同心球面为高斯面，由高斯定理 ∮E·dS=Q/ε₀。设球体带正电荷，电场强度方向沿径向朝外。球内（r&lt;R）：E=Qr/(4πε₀R³)；球外（r&gt;R）：E=Q/(4πε₀r²)。</div></details>
+    <div class="qcard"><div class="qhead"><span class="qtag">刚体·1</span><span class="qno">题 8</span></div>
+      <div class="qstem">半径为 R 的飞轮可绕通过飞轮中心 O 且垂直轮面的水平轴转动，在绕过飞轮的绳子的一端挂一质量为 m 的重物，令重物以初速度为零下落，带动飞轮转动。在重物下落过程中，飞轮轴承间的摩擦不计，绳子的质量不计且不可伸长。设重物下落距离 h 时所用的时间为 t，请计算飞轮的转动惯量 J。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：设绳子的拉力为 F_T，对飞轮由转动定律 F_T·R = Jα；对重物由牛顿定律 mg − F_T = ma。<br>由于绳子不可伸长，a = Rα。重物作匀加速下落，h = ½at²。<br>由上述各式解得飞轮的转动惯量 J = mR²(gt²/(2h) − 1)。</div></details>
     </div>
-    <div class="qcard"><div class="qhead"><span class="qtag">电磁·球壳</span><span class="qno">题 9</span></div>
-      <div class="qstem">同心球面（球壳）带电：求各区域电场分布与电势分布、两球面间电势差。</div>
-      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：（1）电场分布呈球对称，取同心球面为高斯面，由高斯定理根据不同半径的高斯面内的电荷分布，解得各区域内的电场分布。（2）由电场强度与电势的积分关系 V_B−V_A=−∫E·dl，可得各相应区域内的电势分布；两球面间的电势差由积分求得。</div></details>
-    </div>
-    <div class="qcard"><div class="qhead"><span class="qtag">电磁·柱对称</span><span class="qno">题 10</span></div>
-      <div class="qstem">同轴圆柱面（圆柱电容器）：求两圆柱面之间的电场强度与电势差。</div>
-      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：（1）作同轴圆柱面为高斯面，根据高斯定理有 E·2πrL=Q/ε₀，可得两圆柱面之间的电场强度 E=λ/(2πε₀r)（λ 为单位长度电荷）。（2）根据电势差的定义 V=∫E·dr，解得两圆柱面间电势差。</div></details>
-    </div>
-    <div class="qcard"><div class="qhead"><span class="qtag">电磁·安培力</span><span class="qno">题 11</span></div>
-      <div class="qstem">无限长直导线旁的矩形载流线圈：求线圈所受的安培力。</div>
-      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：矩形上、下两段导线所受安培力大小相等、方向相反，对不变形的矩形回路来说两力的矢量和为零。左右两边受力 F=μ₀I₁I₂L/(2πr)。线框所受总的安培力为左右两边力之差，合力的方向朝左，指向导线。</div></details>
+    <div class="qcard"><div class="qhead"><span class="qtag">刚体·2</span><span class="qno">题 9</span></div>
+      <div class="qstem">质量为 m 的子弹 A，穿过如图所示的摆锤 B 后，速率由 v 减少到 v/2。已知摆锤的质量为 m′，由质量为 m′ 的均匀细棒连接，棒长 l，如果摆锤能在垂直平面内完成一次完全的圆周运动，子弹的速度 v 最小值应为多少？（已知均匀细棒对过 O 点且垂直平面的转轴的转动惯量为 m′l²/3）</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：取子弹与摆为系统，根据角动量守恒：J₁(v/l) = J₁(v/2l) + (J₂+J₃)ω₀。<br>子弹对过 O 点的转动惯量 J₁ = ml²；摆锤对过 O 点的转动惯量 J₂ = m′l²；细棒对过 O 点的转动惯量 J₃ = m′l²/3。<br>摆在转动过程中机械能守恒，选摆锤位于最低点位置为势能零点：½(J₂+J₃)ω₀² + ½m′gl = m′g·2l + m′g·(3/2)l。<br>解得 v = (4m′/m)√(2gl)（结合最高点恰好完成圆周的条件）。</div></details>
     </div>
   </div>
   </section>
 
-  <section class="block"><h2>五、波动光学（干涉）</h2>
+  <section class="block"><h2>第五章 · 机械振动</h2>
   <div class="qlist">
-    <div class="qcard"><div class="qhead"><span class="qtag">光学·双缝</span><span class="qno">题 12</span></div>
-      <div class="qstem">杨氏双缝干涉：已知中央明纹两侧第 k 级明纹间距，求双缝间距或波长。</div>
-      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：中央明条纹两侧第五级明纹间距为 Δx = 2k·(Dλ/d)，则双缝间距 d = 2kDλ/Δx（或由 Δx 反解波长 λ）。</div></details>
+    <div class="qcard"><div class="qhead"><span class="qtag">振动·1</span><span class="qno">题 10</span></div>
+      <div class="qstem">放置在水平桌面上的弹簧振子，其简谐振动的振幅 A = 2.0×10⁻² m，周期 T = 0.5 s，当 t=0 时（1）振动物体在正方向端点；（2）振动物体在平衡位置，向负方向运动；（3）振动物体在 x = 1.0×10⁻² m 处，向负方向运动；（4）振动物体在 x = −1.0×10⁻² m 处，向正方向运动。求以上各种情况的运动方程。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：设振动方程 x = Acos(ωt+φ)，ω = 2π/T = 4π，A = 2.0×10⁻² m，故 x = 0.02cos(4πt+φ)，v = −0.08π·sin(4πt+φ)。<br>（1）t=0 时 x=0.02 m：0.02 = 0.02cosφ，φ=0，得 x = 0.02cos(4πt)。<br>（2）t=0 时 x=0 向负向：0=0.02cosφ，φ=±π/2，v=−0.08πsinφ&lt;0，取 φ=π/2，得 x = 0.02cos(4πt+π/2)。<br>（3）t=0 时 x=0.01 m 向负向：φ=±π/3，v&lt;0，取 φ=π/3，得 x = 0.02cos(4πt+π/3)。<br>（4）t=0 时 x=−0.01 m 向正向：φ=±4π/3，v&gt;0，取 φ=4π/3，得 x = 0.02cos(4πt+4π/3)。</div></details>
     </div>
-    <div class="qcard"><div class="qhead"><span class="qtag">光学·薄膜</span><span class="qno">题 13</span></div>
-      <div class="qstem">肥皂膜（薄膜）干涉：判断反射光呈现的颜色。</div>
-      <details class="ans"><summary>显示参考答案</summary><div class="ansbody">解：由反射光干涉加强条件 2ne+λ/2=kλ（考虑半波损失）。对紫色（λ≈400 nm）与红色（λ≈700 nm）分别判断是否满足加强条件。若紫色、红色均加强，所以肥皂膜的正面呈紫红色。</div></details>
+    <div class="qcard"><div class="qhead"><span class="qtag">振动·2</span><span class="qno">题 11</span></div>
+      <div class="qstem">如图，质量为 1.0×10⁻² kg 的子弹，以 500 m/s 的速度射入木块，并嵌在木块中，同时使弹簧压缩从而作简谐运动。设木块的质量为 4.99 kg，弹簧的劲度系数为 8.0×10³ N/m，若以弹簧原长时物体所在处为坐标原点，向左为 x 轴正向，求简谐运动方程。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：振动系统角频率 ω = √(k/(m₁+m₂)) = √(8.0×10³/(0.01+4.99)) = 40 s⁻¹。<br>由动量守恒定律得振动初始速度 v₀ = m₁v/(m₁+m₂) = 0.01×500/5.0 = 1.0 m/s。<br>初始位移 x₀ = 0，振幅 A = √(x₀² + v₀²/ω²) = 2.5×10⁻² m。<br>由旋转矢量图可知初相位 φ₀ = π/2，故简谐运动方程 x = 2.5×10⁻²cos(40t + π/2) m。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">振动·3</span><span class="qno">题 12</span></div>
+      <div class="qstem">已知两同方向、同频率的简谐运动的运动方程分别为 x₁ = 0.05cos(10t + 0.75π) m；x₂ = 0.06cos(10t + 0.25π) m。求：（1）合振动的振幅及初相；（2）若有另一同方向、同频率的简谐运动 x₃ = 0.07cos(10t + φ₃) m，则 φ₃ 为多少时，x₁+x₃ 的振幅最大？又 φ₃ 为多少时，x₂+x₃ 的振幅最小？</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：(1) 因为 Δφ = φ₂−φ₁ = −π/2，故合振动振幅 A = √(A₁²+A₂²+2A₁A₂cos(φ₂−φ₁)) = 7.8×10⁻² m。<br>合振动初相 φ = arctan[(A₁sinφ₁+A₂sinφ₂)/(A₁cosφ₁+A₂cosφ₂)] = arctan11 ≈ 1.48 rad。<br>(2) 要使 x₁+x₃ 振幅最大，即两振动同相，Δφ = 2kπ，得 φ₃ = φ₁ + 2kπ = 2kπ + 0.75π (k=0,±1,±2,…)。<br>要使 x₂+x₃ 振幅最小，即两振动反相，Δφ = (2k+1)π，得 φ₃ = φ₂ + (2k+1)π = 2kπ + 1.25π (k=0,±1,±2,…)。</div></details>
+    </div>
+  </div>
+  </section>
+
+  <section class="block"><h2>第六章 · 机械波</h2>
+  <div class="qlist">
+    <div class="qcard"><div class="qhead"><span class="qtag">波·1</span><span class="qno">题 13</span></div>
+      <div class="qstem">波源作简谐运动，其周期为 0.02 s，若该振动以 100 m/s 的速度沿直线传播，设 t=0 时波源处的质点经平衡位置向正方向运动，求：（1）距离波源 15.0 m 和 5.0 m 两处质点的运动方程和初相位；（2）距波源分别为 16.0 m 和 17.0 m 的两质点间的相位差。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：（1）T = 0.02 s，u = 100 m/s，ω = 2π/T = 100π s⁻¹，λ = uT = 2 m。<br>t=0 时波源处质点经平衡位置向正方向运动，由旋转矢量法得初相 φ₀ = −π/2。<br>若以波源为坐标原点，波动方程 y = Acos(100πt − x/100·π − π/2)（x 单位 m）。<br>距波源 x₁=15.0 m 处：y₁ = Acos(100πt − 15.5π)，初相 φ₁₀ = −15.5π；x₂=5.0 m 处：y₂ = Acos(100πt − 5.5π)，初相 φ₂₀ = −5.5π。<br>（2）Δφ = φ₁−φ₂ = 2π(x₁−x₂)/λ = 2π×2/2 = π。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">波·2</span><span class="qno">题 14</span></div>
+      <div class="qstem">两相干波波源位于同一介质中的 A、B 两点，其振幅相等、频率皆为 100 Hz，B 比 A 的相位超前 π。若 A、B 相距 30.0 m，波速为 u = 400 m·s⁻¹，试求 AB 连线上因干涉而静止的各点的位置。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：λ = u/ν = 4.0 m。以 A、B 两点中点 O 为原点，取坐标如图。<br>（1）位于 A 点左侧：Δφ = φ_B−φ_A − 2π(r_B−r_A)/λ = π − 2π×(−30)/4 = 16π，为 2π 的整数倍，处处加强，无静止点。<br>（2）位于 B 点右侧：Δφ = π − 2π×(30)/4 = −14π，处处加强，无静止点。<br>（3）A、B 之间，设任一点 P 距原点为 x：r_B = 15−x，r_A = 15+x，Δφ = π − 2π(−2x)/4 = (x+1)π。<br>干涉静止条件 Δφ = (2k+1)π，即 (x+1)π = (2k+1)π，得 x = 2k (m)（k=0,±1,±2,…）。因 x ≤ 15 m，则 k ≤ 7，共有 15 个静止点。</div></details>
+    </div>
+  </div>
+  </section>
+
+  <section class="block"><h2>第七章 · 气体动理论</h2>
+  <div class="qlist">
+    <div class="qcard"><div class="qhead"><span class="qtag">气体·1</span><span class="qno">题 15</span></div>
+      <div class="qstem">某些恒星的温度可达到 1.0×10⁸ K，这是发生聚变反应（热核反应）所需的温度。在此温度下的恒星可视为由质子组成（大量质子可视为理想气体，质子的摩尔质量 M = 1×10⁻³ kg/mol）。试求：（1）质子的平均动能；（2）质子的方均根速率。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：（1）将质子视为理想气体，由理想气体温度公式得平均动能 εₖ = (3/2)kT = (3/2)×1.38×10⁻²³×1.0×10⁸ = 2.07×10⁻¹⁵ J。<br>（2）方均根速率 √(v²) = √(3RT/M) = √(3×8.31×1.0×10⁸/(1×10⁻³)) = 1.58×10⁶ m/s。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">气体·2</span><span class="qno">题 16</span></div>
+      <div class="qstem">当温度为 0°C 时，可将气体分子视为刚性分子，求此温度下：（1）氧气分子的平均平动动能和平均转动动能；（2）4.0×10⁻³ kg 氧气的内能；（3）4.0×10⁻³ kg 氦气的内能。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：气体温度 T = 273 K。<br>（1）氧气分子平均平动动能 ε̄_kt = (3/2)kT = 5.7×10⁻²¹ J；平均转动动能 ε̄_kr = (2/2)kT = 3.8×10⁻²¹ J。<br>（2）氧气的内能 E = (m′/M)·(i/2)RT = (4.0×10⁻³/32×10⁻³)×(5/2)×8.31×273 = 7.1×10² J。<br>（3）氦气的内能 E = (m′/M)·(i/2)RT = (4.0×10⁻³/4.0×10⁻³)×(3/2)×8.31×273 = 3.4×10³ J。</div></details>
+    </div>
+  </div>
+  </section>
+
+  <section class="block"><h2>第八章 · 热力学基础</h2>
+  <div class="qlist">
+    <div class="qcard"><div class="qhead"><span class="qtag">热力学·1</span><span class="qno">题 17</span></div>
+      <div class="qstem">一定量的空气，吸收了 1.71×10³ J 的热量，并保持在 1×10⁵ Pa 下膨胀，体积从 1×10⁻² m³ 增加到 1.5×10⁻² m³，问空气对外做了多少功？它的内能改变了多少？</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：在等压过程中对外做功 W = p(V₂−V₁) = 1×10⁵ × (1.5×10⁻² − 1×10⁻²) = 500 J。<br>根据热力学第一定律 ΔU = Q − W = 1710 − 500 = 1210 J。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">热力学·2</span><span class="qno">题 18</span></div>
+      <div class="qstem">0.32 kg 的氧气作如图所示的循环，循环路径为 abcda。V₂ = 2V₁，T₁ = 300 K，T₂ = 200 K。求循环效率（设氧气可以看作理想气体）。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：氧气摩尔数 ν = M/M_m = 0.32/(32×10⁻³) = 10 mol，双原子分子 C_V,m = (5/2)R。<br>ab 过程为等温吸热：Q_ab = νRT₁ln(V₂/V₁) = 10×8.31×300×ln2 = 1.73×10⁴ J。<br>bc 过程等体放热：Q_bc = νC_V,m(T₂−T₁) = −2.08×10⁴ J。<br>cd 过程等温放热：Q_cd = νRT₂ln(V₁/V₂) = −1.15×10⁴ J。<br>da 过程等体吸热：Q_da = νC_V,m(T₁−T₂) = 2.08×10⁴ J。<br>循环效率 η = 1 − Q₂/Q₁ = 1 − (2.08+1.15)/(1.73+2.08) = 15.22%。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">热力学·3</span><span class="qno">题 19</span></div>
+      <div class="qstem">一卡诺热机的低温热源温度为 7°C，效率为 40%，若要将其效率提高到 50%，问高温热源的温度需提高多少？</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：T₂ 为低温热源温度（T₂=280 K）。设高温热源温度分别为 T₁′、T₁″，有 η′=1−T₂/T₁′，η″=1−T₂/T₁″。<br>高温热源需提高的温度 ΔT = T₁″−T₁′ = [1/(1−η″) − 1/(1−η′)]·T₂ = [1/0.5 − 1/0.6]×280 = 93.3 K。</div></details>
+    </div>
+  </div>
+  </section>
+
+  <section class="block"><h2>第九章 · 静电场</h2>
+  <div class="qlist">
+    <div class="qcard"><div class="qhead"><span class="qtag">静电场·1</span><span class="qno">题 20</span></div>
+      <div class="qstem">设在半径为 R 的球体内电荷均匀分布，电荷体密度为 ρ。求带电球内外的电场强度分布。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：以带电球的球心为中心作同心球面为高斯面，由高斯定理 ∮E·dS = q/ε₀。<br>设球体带正电荷，电场方向沿径向朝外。<br>球内（0&lt;r&lt;R）：E·4πr² = (1/ε₀)·(4πr³/3)·ρ，得 E = ρr/(3ε₀)（矢量式 E⃗ = (ρ/3ε₀)r⃗）。<br>球外（r&gt;R）：E·4πr² = (1/ε₀)·(4πR³/3)·ρ，得 E = ρR³/(3ε₀r²)，即 E⃗ = (ρR³/3ε₀r²)e⃗_r。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">静电场·2</span><span class="qno">题 21</span></div>
+      <div class="qstem">两个同心球面的半径分别为 R₁ 和 R₂，各自带有电荷 Q₁ 和 Q₂，求：（1）各区域电势的分布；（2）两球面间的电势差为多少？</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：（1）电场分布呈球对称。取同心球面为高斯面，由高斯定理解得各区域电场：r&lt;R₁：E₁=0；R₁&lt;r&lt;R₂：E₂=Q₁/(4πε₀r²)；r&gt;R₂：E₃=(Q₁+Q₂)/(4πε₀r²)。<br>由 V = ∫E·dl 得各区域电势：r&lt;R₁：V₁ = Q₁/(4πε₀R₁) + Q₂/(4πε₀R₂)；R₁&lt;r&lt;R₂：V₂ = Q₁/(4πε₀r) + Q₂/(4πε₀R₂)；r&gt;R₂：V₃ = (Q₁+Q₂)/(4πε₀r)。<br>（2）两球面间电势差 U₁₂ = ∫_{R₁}^{R₂} E₂·dl = (Q₁/4πε₀)(1/R₁ − 1/R₂)。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">静电场·3</span><span class="qno">题 22</span></div>
+      <div class="qstem">两个很长的共轴圆柱面（R₁ = 3.0×10⁻² m，R₂ = 0.10 m），带有等量异号的电荷，两者的电势差为 450 V。求：（1）圆柱面单位长度上带有多少电荷？（2）r = 0.05 m 处的电场强度的大小。（已知 ε₀ = 8.85×10⁻¹² C²·N⁻¹·m⁻²，ln(10/3) = 1.2）</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：（1）作同轴圆柱面为高斯面，由高斯定理得两圆柱面间电场 E = λ/(2πε₀r)（R₁&lt;r&lt;R₂）。<br>根据电势差定义 U₁₂ = ∫_{R₁}^{R₂} E·dr = (λ/2πε₀)ln(R₂/R₁)，解得 λ = 2πε₀U₁₂/ln(R₂/R₁) = 2.1×10⁻⁸ C/m。<br>（2）r = 0.05 m 处 E = λ/(2πε₀r) = 7475 V/m。</div></details>
+    </div>
+  </div>
+  </section>
+
+  <section class="block"><h2>第十一章 · 恒定磁场</h2>
+  <div class="qlist">
+    <div class="qcard"><div class="qhead"><span class="qtag">磁场·1</span><span class="qno">题 23</span></div>
+      <div class="qstem">如图所示，几种载流导线在平面内分布，电流均为 I，它们在点 O 的磁感应强度各为多少？（1）长直电流 + 1/4 圆弧；（2）圆电流 + 长直电流；（3）1/2 圆电流 + 两段半无限长直电流。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：（1）长直电流对 O 点有 Idl⃗×r⃗ = 0，产生磁场为零，O 点总磁感应强度为 1/4 圆弧电流所激发：B₀ = μ₀I/(8R)，方向垂直纸面向外。<br>（2）将载流导线看作圆电流和长直电流叠加：B₀ = μ₀I/(2R) − μ₀I/(2πR) = (μ₀I/2R)(1−1/π)，方向垂直纸面向外。<br>（3）将载流导线看作 1/2 圆电流和两段半无限长直电流叠加：B₀ = μ₀I/(4πR) + μ₀I/(4πR) + μ₀I/(4R) = μ₀I/(2πR) + μ₀I/(4R)。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">磁场·2</span><span class="qno">题 24</span></div>
+      <div class="qstem">载流长直导线的电流强度为 I，求通过图示矩形面积 cdef 的磁通量（d₁、d₂、l 均为已知）。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：载流长直导线产生的 B = μ₀I/(2πr)，方向垂直纸面向里。取面元 dS = l·dr（与导线平行的矩形小条，法线向里为正），则通过该面元的磁通量 dφ_m = B·dS = (μ₀I/2πr)·l·dr。<br>φ_m = ∫_{d₁}^{d₂} (μ₀I/2πr)·l·dr = (μ₀Il/2π)·ln(d₂/d₁)。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">磁场·3</span><span class="qno">题 25</span></div>
+      <div class="qstem">有一无限长圆轴电缆，由一圆柱导体（半径为 R₁）和同轴的导体圆管（内、外半径分别为 R₂、R₃）构成，其中分别通有等值、反向且在导体横截面上均匀分布的电流 I，求：（1）r&lt;R₁；（2）R₁&lt;r&lt;R₂；（3）R₂&lt;r&lt;R₃；（4）r&gt;R₃ 各区域的磁感应强度大小。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：由安培环路定理 ∮B·dl = B·2πr = μ₀ΣI。<br>（1）r&lt;R₁：B·2πr = μ₀·(I/πR₁²)·πr²，得 B = μ₀Ir/(2πR₁²)。<br>（2）R₁&lt;r&lt;R₂：B·2πr = μ₀I，得 B = μ₀I/(2πr)。<br>（3）R₂&lt;r&lt;R₃：B·2πr = μ₀I·[1−(r²−R₂²)/(R₃²−R₂²)]，得 B = (μ₀I/2πr)[1−(r²−R₂²)/(R₃²−R₂²)]。<br>（4）r&gt;R₃：B·2πr = μ₀(I−I) = 0，得 B = 0。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">磁场·4</span><span class="qno">题 26</span></div>
+      <div class="qstem">如图所示，一根长直导线载有电流 I₁ = 30 A，矩形回路载有电流 I₂ = 20 A，试计算作用在回路上的合力。已知 d = 1.0 cm，b = 8.0 cm，l = 0.12 m。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：矩形上、下两段导线所受安培力大小相等、方向相反，矢量和为零。线框所受总安培力为左右两边力之差：<br>F₃ = μ₀I₁I₂l/(2πd)，F₄ = μ₀I₁I₂l/(2π(d+b))。<br>F = F₃ − F₄ = μ₀I₁I₂l/(2πd) − μ₀I₁I₂l/(2π(d+b)) = 1.28×10⁻³ N，合力的方向朝左，指向导线。</div></details>
+    </div>
+  </div>
+  </section>
+
+  <section class="block"><h2>第十四章 · 波动光学</h2>
+  <div class="qlist">
+    <div class="qcard"><div class="qhead"><span class="qtag">光学·1</span><span class="qno">题 27</span></div>
+      <div class="qstem">在双缝干涉实验中，用波长 λ = 546.1 nm 的单色光照射，双缝与屏的距离 d′ = 300 mm。测得中央明纹两侧的两个第五级明条纹的间距为 12.2 mm，求双缝间的距离。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：中央明条纹两侧第五级明纹间距 x₅ − x₋₅ = 10Δx，得 Δx = (x₅−x₋₅)/10 = 1.22×10⁻³ m。<br>双缝间距 d = d′λ/Δx = 0.3×546.1×10⁻⁹/(1.22×10⁻³) = 1.34×10⁻⁴ m。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">光学·2</span><span class="qno">题 28</span></div>
+      <div class="qstem">白光垂直照射到空气中一厚度为 380 nm 的肥皂膜上，设肥皂膜的折射率为 1.32，试问该膜的正面呈现什么颜色？（可见光范围大概在 400 nm–760 nm）</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：由反射光干涉加强条件 2ne + λ/2 = kλ（考虑半波损失），得 λ = 2ne/(k−1/2) = 1003.2/(k−1/2) nm。<br>k=1：λ₁ = 2006.4 nm（红外，不可见）；k=2：λ₂ = 668.8 nm（红色）；k=3：λ₃ = 401.28 nm（紫色）。<br>所以肥皂膜正面呈紫红色。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">光学·3</span><span class="qno">题 29</span></div>
+      <div class="qstem">一单色平行光垂直入射一单缝，其衍射第三级明纹位置恰好与波长为 600 nm 的单色光垂直入射该缝时衍射的第二级位置重合，试求该单色光的波长。</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：明纹条件 b·sinθ = (2k+1)λ/2。第三级明纹（k₁=3）与 600 nm 光第二级（k₂=2）位置重合：<br>b·sinθ = (2×3+1)λ₁/2 = (2×2+1)×600/2，即 7λ₁/2 = 5×600/2，得 λ₁ = 5×600/7 = 428.6 nm。</div></details>
+    </div>
+    <div class="qcard"><div class="qhead"><span class="qtag">光学·4</span><span class="qno">题 30</span></div>
+      <div class="qstem">老鹰眼睛的瞳孔直径约为 6 mm，当它飞多高时恰可看清地面身长为 5 cm 的小老鼠？（设光的波长为 600 nm）</div>
+      <details class="ans"><summary>显示答案</summary><div class="ansbody">解：最小分辨角 θ₀ = 1.22λ/D。<br>设小老鼠身长为 L，老鹰飞翔高度为 h，当小老鼠对鹰眼的张角为 θ₀ 时恰好看清：θ₀ = L/h。<br>h = LD/(1.22λ) = 0.05×6×10⁻³/(1.22×600×10⁻⁹) = 409.8 m。</div></details>
     </div>
   </div>
   </section>
@@ -121,6 +204,6 @@
     <a class="disabled">已是最后专题</a>
   </nav>
 </main>
-<footer class="footer">大学物理 A 期末复习 · 重点主观题专题</footer>
+<footer class="footer">大学物理 A 期末复习 · 课后作业题（大题）</footer>
 </body>
 </html>
